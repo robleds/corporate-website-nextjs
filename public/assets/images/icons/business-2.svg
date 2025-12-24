@@ -1,0 +1,28 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 99" width="108" height="99">
+	<title>Group_175</title>
+	<style>
+		.s0 { fill: none;stroke: #fff;stroke-linejoin: round;stroke-width: 2 } 
+	</style>
+	<g id="Group_175">
+		<g id="Group_127">
+			<g id="Layer">
+				<g id="Group_126">
+					<path id="Path_10609" class="s0" d="m106.1 30.8h-104.2l14.9-26c1.1-1.9 3.1-3.1 5.4-3.1h63.6c2.2 0 4.3 1.2 5.4 3.1z"/>
+					<path id="Line_42" class="s0" d="m72.7 2.2l8 29"/>
+					<path id="Line_43" class="s0" d="m26.7 31.2l8-29"/>
+					<path id="Line_44" class="s0" d="m53.7 2.2v29"/>
+					<path id="Path_10610" class="s0" d="m26.9 30.8c0 6.9-5.6 12.5-12.5 12.5-6.9 0-12.5-5.6-12.5-12.5"/>
+					<path id="Path_10611" class="s0" d="m54 30.8c0 6.9-6.1 12.5-13.6 12.5-7.4 0-13.5-5.6-13.5-12.5"/>
+					<path id="Path_10612" class="s0" d="m81.1 30.8c0 6.9-6.1 12.5-13.6 12.5-7.4 0-13.5-5.6-13.5-12.5"/>
+					<path id="Path_10613" class="s0" d="m106.1 30.8c0 6.9-5.6 12.5-12.5 12.5-6.9 0-12.5-5.6-12.5-12.5"/>
+					<path id="Path_10614" class="s0" d="m97.8 42.6v48.7c0 3.4-2.8 6.2-6.3 6.2h-75c-3.5 0-6.3-2.8-6.3-6.2v-48.7"/>
+					<path id="Line_45" class="s0" d="m22.7 60.2l4-4"/>
+					<path id="Line_46" class="s0" d="m22.7 73.2l17-17"/>
+					<path id="Line_47" class="s0" d="m72.7 68.2h-4"/>
+					<path id="Line_48" class="s0" d="m68.6 43.3v54.2"/>
+					<path id="Line_49" class="s0" d="m10.7 85.2h58"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

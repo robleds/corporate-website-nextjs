@@ -1,0 +1,30 @@
+{
+  "parser": "@typescript-eslint/parser",
+  "extends": ["next", "prettier", "eslint:recommended", "plugin:@typescript-eslint/recommended"],
+  "plugins": ["prettier", "eslint-plugin-import-helpers", "@typescript-eslint"],
+  "rules": {
+	"react/display-name": "off",
+	"prettier/prettier": "error",
+    "react/function-component-definition": ["error", { "namedComponents": "arrow-function" }],
+    "import-helpers/order-imports": [
+			"warn",
+			{
+				"newlinesBetween": "always",
+				"groups": [
+					["/^react/", "/^next/"],
+					"module",
+					"/^@chakra/",
+					"/^components/",
+					"/^hooks/",
+					"/^./components/",
+					"/^./hooks/",
+					"/^layouts/",
+					["/^styles/", "/^./styles/"],
+					"/^types/",
+					["parent", "sibling", "index"]
+				],
+				"alphabetize": { "order": "asc", "ignoreCase": true }
+			}
+		]
+  }
+}
